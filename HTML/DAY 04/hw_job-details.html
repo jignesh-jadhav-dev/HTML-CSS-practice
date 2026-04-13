@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Job Details</h2>
+    <hr />
+    <label for="title">Job Title</label>
+    <input type="text" id="title" />
+    <br />
+    <br />
+    <label for="description">Description</label>
+    <textarea name="description" id="description" rows="4"></textarea>
+    <span>Brief Description should have almost 500 characters</span>
+    <br /> <br>
+    <label for="name">Company Name: </label>
+    <input type="text" id="name" />
+    <br />
+    <br />
+    <label for="number">Company Number: </label>
+    <input type="text" id="number" />
+    <br />
+    <br />
+    <label for="person">Company person: </label>
+    <input type="text" id="person" />
+    <br />
+    <br />
+    <label for="email">Email: </label>
+    <input type="email" id="email" />
+    <pre></pre>
+    <div id="work">
+      <label for="work">Work Status</label>
+      <input type="checkbox" name="work" id="full" value="full" />
+      <label for="full">Full Time</label>
+
+      <input type="checkbox" name="work" id="Part" value="Part" />
+      <label for="Part">Part Time</label>
+
+      <input type="checkbox" name="work" id="Per" value="Per" />
+      <label for="Per">Per Dim</label>
+
+      <input type="checkbox" name="work" id="Other" value="Other" />
+      <label for="Other">Other</label>
+    </div>
+    <br />
+
+    <div id="dollor">
+      <label for="salary">Salaty</label>
+      <input type="text" id="salary" />
+      <select name="dollor" id="dollor">
+        <option value="US" selected>US Dollar</option>
+        <option value="rupaya">Indian Rupaya</option>
+        <option value="uk">UK Dollar</option>
+        <option value="money">Money</option>
+      </select>
+      <select name="year" id="year">
+        <option value="2025" selected>2025</option>
+        <option value="2024">2024</option>
+        <option value="2023">2023</option>
+        <option value="2022">2022</option>
+        <option value="2021">2021</option>
+      </select>
+    </div>
+    <br />
+    <label for="Experience">Experience(Years)</label>
+    <input type="text" id="Experience" /><br />
+    <br />
+    <label for="Locations">Locations</label>
+    <input type="text" id="Locations" /><br />
+    <br />
+    <div>
+      <label for="Qualification">Qualification</label>
+      <textarea id="Qualification" rows="4">
+Any Hign School Associate Pre Bachelors</textarea
+      >
+      <button type="button">ADD>></button>
+      <button type="button">>>Remove</button>
+      <textarea cols="3" rows="4">Any</textarea>
+    </div>
+    <br />
+    <br />
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </body>
+</html>

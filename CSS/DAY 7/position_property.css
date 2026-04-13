@@ -1,0 +1,42 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.container {
+  width: 80%;
+  height: 80vh;
+  border: 1px solid black;
+  position: relative;
+}
+.demo {
+  height: 140px;
+  width: 540px;
+  border: 1px solid red;
+}
+.d1 {
+  background: lightskyblue;
+  /* position: static; */
+  position: relative;
+  /* top: 0px; */
+  z-index: (2);
+  /* left: 400px; */
+  /* right: 300px; */
+  /* bottom: 0px; */
+  /* position: absolute; */
+}
+.d2 {
+  background: gray;
+  top: 0px;
+  left: 0px;
+  z-index: (1);
+}
+.d3 {
+  background: pink;
+}

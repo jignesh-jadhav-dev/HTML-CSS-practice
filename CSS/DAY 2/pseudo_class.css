@@ -1,0 +1,30 @@
+.demo:link{
+    color: black;
+}
+.demo:visited{
+    color: aqua;
+}
+.demo:hover{
+    color: brown;
+}
+/* .demo:active{
+    color: green; */
+}
+.demo:focus{
+    color: pink;
+}
+#text:active{
+    background: red;
+}
+#text:focus{
+    background: red;
+}
+/* .list-demo > li:first-child{
+    color: blue;
+} */
+/* .list-demo > li:last-child{
+    color: hotpink;
+} */
+.list-demo > li:nth-child(odd){
+    color: hotpink;
+}

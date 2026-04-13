@@ -1,0 +1,16 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.containar {
+    height: 300px;
+    width: 500px;
+    border: 2px solid yellow;
+    /* border-top: 1px solid black; */
+    /* padding: 40px; */
+    /* padding: 40px 20px; */
+    /* padding-left: 10px; */
+    /* margin: 45px; */
+
+}

@@ -1,0 +1,43 @@
+.head {
+  color: green;
+  /* text-align: center; */
+  /* text-align: end; */
+  /* text-decoration: underline; */
+  /* text-decoration: overline; */
+  /* text-decoration: line-through; */
+  /* text-transform: lowercase; */
+  /* font-weight: normal; */
+  /* font-size: 20px; */
+  font-family: cursive;
+  letter-spacing: 5px;
+  text-shadow: 2px 2px 5px gray;
+  text-shadow: 2px 3px 5px rebeccapurple;
+}
+.para {
+  text-transform: uppercase;
+  text-transform: capitalize;
+  font-weight: bold;
+  font-size: 13px;
+  word-spacing: 10px;
+  text-indent: 30px;
+}
+a {
+  font-size: 30px;
+  text-decoration: none;
+  color: black;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: blue;
+}
+.list {
+  list-style: square;
+}
+.container {
+  height: 200px;
+  width: 300px;
+  border: 1px solid black;
+  box-shadow: 2px 2px 5px black;
+  box-shadow: 0px 0px 9px black;
+}

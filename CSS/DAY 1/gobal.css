@@ -1,0 +1,26 @@
+*{
+    background: yellow;
+}
+
+
+pre{
+    background: red;
+    color: blueviolet;
+}
+#head{
+    background: rgb(171, 51, 119);
+    color: aqua;
+}
+#d1{
+    color: brown;
+}
+.demo{
+    background: red;
+    color: brown;
+}
+h1{
+    color: pink;
+}
+article,section,.a2{
+    color: blue;
+}

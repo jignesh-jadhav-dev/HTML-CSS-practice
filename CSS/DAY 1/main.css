@@ -1,0 +1,9 @@
+@import url("./gobal.css");
+
+span{
+    color: blue;
+    background: green;
+}
+p{
+    background: yellow;
+}

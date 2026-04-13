@@ -1,0 +1,43 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container {
+  height: 200px;
+  width: 200px;
+  background: yellow;
+  animation-name: box;
+  /* animation-duration: 1.5s; */
+  /* animation-iteration-count: infinite; */
+  /* animation-direction: alternate; */
+  /* animation-delay: 2s; */
+  /* animation-timing-function: linear; */
+  /* animation-timing-function: ease-in-out; */
+  animation: box 5s alternate infinite linear 2s;
+}
+/* @keyframes box {
+  from {
+    transform: translate(0);
+  }
+  to {
+    transform: translate(100px, 200px) rotate(3600deg) scale(0.7);
+  }
+} */
+@keyframes box {
+  0% {
+    transform: translate(0);
+  }
+  50% {
+    transform: translate(200px, 0) rotate(1000deg) scale(0.7);
+  }
+  100% {
+    transform: translate(0, 200px) rotate(3000deg) scale(0.8);
+  }
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="./form.html">
+        <h1>information </h1>
+
+        <label for="first">First name</label>
+        <input type="text" name="" placeholder="Enter Your First Name" id="first">
+
+        <pre></pre>
+
+        <label for="last">last name</label>
+        <input type="text" name="" placeholder="Enter Your Last Name" id="last">
+
+        <pre></pre>
+
+        <label for="date">Date of Birth</label>
+        <input type="date" name="" id="date">
+
+        <pre></pre>
+
+        <label for="gender">Select gender</label>
+        <div id="gender">
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+
+            <input type="radio" name="gender" id="other" value="other">
+            <label for="other">Other</label>
+        </div>
+
+        <pre></pre>
+
+        <label for="country">Select country</label>
+        <select name="country" id="country">
+            <option value="country" selected disabled hidden>select your country</option>
+
+            <optgroup label="asia">
+                <option value="india">india</option>
+                <option value="china">china</option>
+                <option value="nepal">nepal</option>
+                <option value="america">america</option>
+                <option value="russia">russia</option>
+            </optgroup>
+
+            <optgroup label="europe">
+                <option value="germany">germany</option>
+                <option value="france">france</option>
+                <option value="belgium">belgium</option>
+                <option value="netherland">netherland</option>
+                <option value="denmark">denmark</option>
+            </optgroup>
+        </select> <br>
+
+        <pre></pre>
+
+        <label for="browser-1">Select browser</label>
+        <input list="browser" name="browser" id="browser-1" placeholder="Select browser">
+        <datalist id="browser">
+            <option value="chrome">chrome</option>
+            <option value="firebox">firebox</option>
+            <option value="opera">opera</option>
+            <option value="safari">safari</option>
+            <option value="microsoft edge">microsoft edge</option>
+        </datalist> <br>
+
+        <pre></pre>
+
+        <label for="percentage">Select percentages :</label>
+        <input type="range" name="percentage" id="percentage" max="100" min="35">
+
+        <pre></pre>
+
+        <button type="submit">Submit</button> <br>
+
+
+        <iframe src="https://youtu.be/pxZTbeobtW0?si=KrOoewF3vKU67Qey" frameborder="0"></iframe>
+
+    </form>
+</body>
+</html>

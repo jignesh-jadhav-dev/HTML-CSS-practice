@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <h1>Registration Form</h1>
+
+      <pre></pre>
+
+      <label for="first">First Name :</label>
+      <input
+        type="text"
+        name="first"
+        placeholder="Enter First Name"
+        id="first"
+      />
+      <br />
+
+      <label for="last">Last Name :</label>
+      <input type="text" name="last" placeholder="Enter last Name" id="last" />
+      <br />
+
+      <label for="email">Email :</label>
+      <input
+        type="email"
+        name="email"
+        placeholder="Enter Email Address"
+        id="email"
+      />
+      <br />
+
+      <label for="password">Password :</label>
+      <input type="password" name="password" id="password" /> <br />
+
+      <label for="gender">Gender</label>
+      <div id="gender">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" id="male" value="male" /> <br />
+
+        <label for="female">Female</label>
+        <input type="radio" name="gender" id="female" value="female" /> <br />
+
+        <label for="other">Other</label>
+        <input type="radio" name="gender" id="other" value="other" /> <br />
+      </div>
+
+      <label for="age">Age :</label>
+      <input type="number" name="age" id="age" /> <br />
+
+      <label for="preferemces">Preferences :</label>
+      <div id="preferemces">
+        <label for="acrylic">Acrylic Painting</label>
+        <input
+          type="checkbox"
+          name="preferemces"
+          id="acrylic"
+          value="acrylic"
+        />
+        <br />
+
+        <label for="oil">Oil Painting</label>
+        <input type="checkbox" name="preferemces" id="oil" value="oil" /> <br />
+
+        <label for="water">Water Color Painting</label>
+        <input type="checkbox" name="preferemces" id="water" value="water" />
+        <br />
+      </div>
+
+      <label for="occuption">Select Occuption</label>
+      <select name="occuption" id="occuption">
+        <option value="occuption" hidden>Select occuption</option>
+        <option value="student" selected>student</option>
+        <option value="farmer">farmer</option>
+        <option value="goverment">goverment worker</option>
+        <option value="private">private worker</option>
+      </select>
+      <br />
+
+      <label for="bio">Bio</label>
+      <textarea
+        id="bio"
+        rows="7"
+        cols="30"
+        placeholder="Share few lines about yourself..."
+      ></textarea>
+      <br />
+
+      <button type="reset">RESET</button>
+      <button type="submit">SUBMIT</button>
+    </form>
+  </body>
+</html>

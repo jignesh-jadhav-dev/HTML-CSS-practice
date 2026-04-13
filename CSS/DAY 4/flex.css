@@ -1,0 +1,31 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.felx-container {
+  width: 80%;
+  height: 85vh;
+  border: 4px solid black;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: row;
+  /* flex-direction: column; */
+  /* flex-direction: row-reverse; */
+  /* flex-direction: column-reverse; */
+  /* align-items: start; */
+  align-items: center;
+  /* align-items: end; */
+  /* justify-content: start; */
+  /* justify-content: end; */
+  justify-content: center;
+  /* justify-content: space-around; */
+  /* justify-content: space-between; */
+  justify-content: space-evenly;
+  gap: 20px;
+}
+.flex-items {
+  height: 120px;
+  width: 120px;
+  border: 2px dashed red;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form action="">
+      <label for="name">Username: </label>
+      <input type="text" name="name" id="name" /> <br />
+
+      <pre></pre>
+
+      <label for="password">Password: </label>
+      <input type="password" name="password" id="password" /> <br />
+
+      <pre></pre>
+
+      <label for="city">City of Employment </label>
+      <input type="text" name="city" id="city" /> <br />
+
+      <pre></pre>
+
+      <label for="web">Web server: </label>
+      <select name="web" id="web">
+        <option value="web-server" selected>-Choose a server-</option>
+        <option value="server-1">Server-1</option>
+        <option value="server-2">Server-2</option>
+        <option value="server-3">Server-3</option>
+        <option value="server-4">Server-4</option>
+        <option value="server-5">Server-5</option>
+      </select>
+
+      <pre></pre>
+
+      <label for="role">Please specify your role </label>
+      <div id="role">
+        <input type="radio" name="role" id="Admin" value="Admin" />
+        <label for="Admin">Admin</label> <br />
+
+        <input type="radio" name="role" id="engineer" value="engineer" />
+        <label for="engineer">Engineer</label> <br />
+
+        <input type="radio" name="role" id="manager" value="manager" />
+        <label for="manager">Manager</label> <br />
+
+        <input type="radio" name="role" id="Guest" value="Guest" />
+        <label for="Guest">Guest</label> <br />
+      </div>
+
+      <pre></pre>
+      <label for="single">Single Sign-on of the following</label>
+      <div id="single">
+        <input type="checkbox" name="single" id="Mail" value="Mail" />
+        <label for="Mail">Mail</label> <br />
+
+        <input type="checkbox" name="single" id="Payroll" value="Payroll" />
+        <label for="Payroll">Payroll</label> <br />
+
+        <input
+          type="checkbox"
+          name="single"
+          id="Self-service"
+          value="Self-service"
+        />
+        <label for="Self-service">Self-service</label> <br />
+      </div>
+      <br />
+      <button type="submit">Login</button>
+      <button type="reset">Reset</button>
+    </form>
+  </body>
+</html>

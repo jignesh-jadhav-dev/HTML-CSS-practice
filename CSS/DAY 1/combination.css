@@ -1,0 +1,26 @@
+.container h1 {
+    background: red;
+    color: #fff;
+}
+
+body > .container > section > h1 {
+    background: rebeccapurple;
+    color: aqua;
+}
+
+.container > section >h1 + p {
+    background: black;
+    color: #fff;
+}
+
+.container > section > h1 ~ p {
+    background: black;
+    color: #fff;
+}
+
+input[type="text"] {
+    background: rgb(214, 88, 10);
+}
+input[required]{
+    background: yellowgreen;
+}

@@ -1,0 +1,32 @@
+.main-container {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to bottom right, red, purple);
+  border: 2px solid red;
+}
+.container {
+  width: 90%;
+  height: 60vh;
+  margin: 80px auto;
+  padding: 20px 20px;
+  background: green;
+  color: white;
+}
+h3 {
+  text-align: center;
+  font-size: 30px;
+}
+table,
+th,
+td {
+  padding: 10px 20px;
+  margin: 10px auto;
+  font-size: 18px;
+}
+table {
+  width: 100%;
+  height: 50vh;
+}
+th {
+  text-align: start;
+}

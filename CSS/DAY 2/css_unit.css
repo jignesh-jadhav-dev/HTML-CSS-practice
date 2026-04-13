@@ -1,0 +1,37 @@
+.html{
+    font-size: 30px;
+}
+.container{
+    /* height: 40mm;
+    width: 40mm; */
+    /* height: 4cm;
+    width: 4cm; */
+    /* height: 4in;
+    width: 4in; */
+    /* height: 400px;
+    width: 400px; */
+    /* height: 40pt;
+    width: 40pt; */
+    /* height: 40pc;
+    width: 40pc; */
+    background: green;
+    font-size: 20px;
+}
+
+.container > p {
+    font-size: 1.5em;
+    /* font-size: 1rem; */
+}
+
+.parent {
+    /* height: 500px;
+    width: 1000px; */
+    height: 90vh;
+    width: 90vw;
+}
+
+.child{
+    height: 80%;
+    width: 80%;
+    background: #ccc;
+}

@@ -1,0 +1,29 @@
+* {
+  padding: 0;
+  margin: 20px auto;
+  box-sizing: border-box;
+}
+
+h3 {
+  text-align: center;
+}
+.thead {
+  background: green;
+  color: white;
+}
+
+th,
+td {
+  padding: 10px 20px;
+}
+
+tr:nth-child(even) {
+  background: gray;
+}
+
+table,
+tr,
+td {
+  border: 2px solid green;
+  border-collapse: collapse;
+}
